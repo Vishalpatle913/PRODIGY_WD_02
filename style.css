@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background 0.5s ease;
+}
+
+/* Light Theme */
+body.light {
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+}
+
+/* Dark Theme */
+body.dark {
+    background: linear-gradient(135deg, #232526, #414345);
+}
+
+.stopwatch {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 320px;
+    animation: fadeIn 1s ease-in-out;
+    transition: background 0.5s, color 0.5s;
+}
+
+#display {
+    font-family: 'Courier New', monospace;
+    font-size: 50px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+    letter-spacing: 2px;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 8px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+#startBtn {
+    background: #28a745;
+}
+
+#stopBtn {
+    background: #dc3545;
+}
+
+#resetBtn {
+    background: #007bff;
+}
+
+#themeBtn {
+    background: #ff9800;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
